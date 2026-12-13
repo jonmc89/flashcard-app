@@ -1,0 +1,74 @@
+/* Global Styles */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --neutral-900: #2e1401;
+  --neutral-600: #6d5b4d;
+  --neutral-100: #f7f3f0;
+  --neutral-0: #fff;
+  --yellow-500: #f8cb46;
+  --blue-400: #92adeb;
+  --blue-600: #5072c7;
+  --teal-600: #47d9c9;
+  --pink-400: #fc8ae5;
+  --pink-500: #f073a3;
+  --pink-700: #e11966;
+}
+
+/* || Main Styles */
+
+/* Body */
+
+body {
+  background-color: var(--neutral-100);
+  padding: 1rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Header */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mode-selector-container {
+  display: flex;
+  position: relative;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.25rem;
+  box-shadow: 0rem 0.2rem 0.05rem var(--neutral-900);
+  border: 0.0625rem solid var(--neutral-900);
+  border-radius: 62.4375rem;
+  background-color: var(--neutral-0);
+  padding: 0.25rem;
+  width: 14.4375rem;
+  height: 100%;
+}
+
+.mode-item {
+  transition:
+    border 0.1s ease-in-out,
+    background-color 0.1s ease-in-out;
+  cursor: pointer;
+  border: 1px solid transparent;
+  border-radius: 62.4375rem;
+  background-color: transparent;
+  padding: 0.625rem 0.75rem;
+  color: var(--neutral-900);
+  font-weight: 600;
+  font-size: 1rem;
+  line-height: 120%;
+}
+
+.mode-item-active {
+  border: 1px solid var(--neutral-900);
+  background-color: var(--yellow-500);
+}
