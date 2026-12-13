@@ -1,6 +1,6 @@
 # Frontend Mentor - Flashcard app solution
 
-This is a solution to the [Flashcard app challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/flashcard-app). Frontend Mentor challenges help you improve your coding skills by building realistic projects. 
+This is a solution to the [Flashcard app challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/flashcard-app). Frontend Mentor challenges help you improve your coding skills by building realistic projects.
 
 ## Table of contents
 
@@ -70,7 +70,7 @@ Users should be able to:
 
 Add a screenshot of your solution. The easiest way to do this is to use Firefox to view your project, right-click the page and select "Take a Screenshot". You can choose either a full-height screenshot or a cropped one based on how long the page is. If it's very long, it might be best to crop it.
 
-Alternatively, you can use a tool like [FireShot](https://getfireshot.com/) to take the screenshot. FireShot has a free option, so you don't need to purchase it. 
+Alternatively, you can use a tool like [FireShot](https://getfireshot.com/) to take the screenshot. FireShot has a free option, so you don't need to purchase it.
 
 Then crop/optimize/edit your image however you like, add it to your project, and update the file path in the image above.
 
@@ -98,22 +98,30 @@ Then crop/optimize/edit your image however you like, add it to your project, and
 
 ### What I learned
 
-Use this section to recap over some of your major learnings while working through this project. Writing these out and providing code samples of areas you want to highlight is a great way to reinforce your own knowledge.
+This is my first time a probably overdue attempt to use forEach loops to manipulate DOM elements of the same kind, I wrote the below to cycle between each mode, exposing the aria-pressed attribute as the comparison.
 
-To see how you can add code snippets, see below:
-
-```html
-<h1>Some HTML code I'm proud of</h1>
-```
-```css
-.proud-of-this-css {
-  color: papayawhip;
-}
-```
 ```js
-const proudOfThisFunc = () => {
-  console.log('🎉')
-}
+// Mode Selector
+
+const modeItemButtonEls = document.querySelectorAll('.mode-item');
+
+modeItemButtonEls.forEach((button) => {
+  button.addEventListener('click', (event) => {
+    const clickedButton = event.currentTarget;
+
+    modeItemButtonEls.forEach((button) => {
+      button.setAttribute(
+        'aria-pressed',
+        button === clickedButton ? 'true' : 'false',
+      );
+      if (button === clickedButton) {
+        button.classList.add('mode-item-active');
+      } else {
+        button.classList.remove('mode-item-active');
+      }
+    });
+  });
+});
 ```
 
 If you want more help with writing markdown, we'd recommend checking out [The Markdown Guide](https://www.markdownguide.org/) to learn more.
