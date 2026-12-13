@@ -21,7 +21,13 @@
   </head>
   <body>
     <header>
-      <img src="./assets/images/logo-small.svg" alt="app logo" />
+      <picture>
+        <source
+          media="(min-width: 768px)"
+          srcset="assets/images/logo-large.svg"
+        />
+        <img src="./assets/images/logo-small.svg" alt="app logo" />
+      </picture>
       <div class="mode-selector-container">
         <button class="mode-item mode-item-active" aria-pressed="true">
           Study Mode
