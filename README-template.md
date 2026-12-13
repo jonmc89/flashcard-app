@@ -98,6 +98,15 @@ Then crop/optimize/edit your image however you like, add it to your project, and
 
 ### What I learned
 
+I am finding this structure to be useful for change image sources for responsive design.
+
+```html
+<picture>
+  <source media="(min-width: 768px)" srcset="assets/images/logo-large.svg" />
+  <img src="./assets/images/logo-small.svg" alt="app logo" />
+</picture>
+```
+
 This is my first time a probably overdue attempt to use forEach loops to manipulate DOM elements of the same kind, I wrote the below to cycle between each mode, exposing the aria-pressed attribute as the comparison.
 
 ```js
