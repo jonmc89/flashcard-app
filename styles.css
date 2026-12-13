@@ -38,6 +38,8 @@ header {
   align-items: center;
 }
 
+/** Mode Selector **/
+
 .mode-selector-container {
   display: flex;
   position: relative;
@@ -71,4 +73,24 @@ header {
 .mode-item-active {
   border: 1px solid var(--neutral-900);
   background-color: var(--yellow-500);
+}
+
+/* || Media Queries */
+
+/* Tablet */
+
+@media screen and (min-width: 48rem) {
+  body {
+    padding: 1.25rem 2rem 2.5rem 2rem;
+  }
+}
+
+/* Desktop */
+
+@media screen and (min-width: 64rem) {
+  body {
+    margin-inline: auto;
+    padding: 1.5rem 0;
+    width: min(100% - 6.25rem, 64rem);
+  }
 }
