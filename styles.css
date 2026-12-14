@@ -37,6 +37,7 @@ header {
   justify-content: space-between;
   align-items: center;
   margin-block-end: 1.5rem;
+  min-width: 23.5625rem;
 }
 
 /* Main */
@@ -45,6 +46,7 @@ main {
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
+  min-width: 23.5625rem;
 }
 
 /** Mode Selector **/
@@ -149,12 +151,71 @@ main {
 /*** Flashcard ***/
 
 .flashcard {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
   box-shadow: 0.1rem 0.1rem 0.1rem var(--neutral-900);
   border: 0.0625rem solid var(--neutral-900);
   border-radius: 0.625rem;
-  background-color: var(--blue-400);
+  background-image: url(./assets/images/pattern-flashcard-bg.svg);
+  background-color: var(--pink-400);
+  padding: 1.25rem 0.75rem;
   width: 100%;
   height: 22.5rem;
+}
+
+.flashcard-catergory {
+  box-shadow: 0.1rem 0.1rem 0.1rem var(--neutral-900);
+  border: 1px solid var(--neutral-900);
+  border-radius: 62.4375rem;
+  background-color: var(--neutral-0);
+  padding: 0.05rem 0.75rem;
+}
+
+.star {
+  position: absolute;
+}
+
+.blue-star {
+  right: 2rem;
+}
+
+.yellow-star {
+  bottom: 2rem;
+  left: 2rem;
+}
+
+/**** Question Answer ****/
+
+.question-answer-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 3rem;
+  text-align: center;
+}
+
+.question {
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+
+/**** Progress Bar ****/
+
+.progress-scroll {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.progress-bar {
+  border: 1px solid var(--neutral-900);
+  border-radius: 62.4375rem;
+  background-color: var(--neutral-0);
+  width: 3.75rem;
+  height: 0.5rem;
 }
 
 /*** Flashcard Section Button ***/
