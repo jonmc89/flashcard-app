@@ -36,6 +36,7 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  margin-block-end: 1.5rem;
 }
 
 /** Mode Selector **/
@@ -75,6 +76,63 @@ header {
   background-color: var(--yellow-500);
 }
 
+/* Flashcard Section */
+
+.flashcard-section {
+  box-shadow: 0.2rem 0.0625rem 0.1rem var(--neutral-900);
+  border: 0.0625rem solid var(--neutral-900);
+  border-radius: 0.75rem;
+  background-color: var(--neutral-0);
+}
+
+/** Flashcard Section Header **/
+
+.flashcard-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 0.0625rem solid var(--neutral-900);
+  padding: 0.75rem 1rem;
+}
+
+.section-header-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: left;
+  gap: 0.625rem;
+}
+
+.catergories-btn,
+.shuffle-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  border: 0.0625rem solid var(--neutral-900);
+  border-radius: 62.4375rem;
+  background-color: var(--neutral-0);
+  padding: 0.75rem 1rem;
+  color: var(--neutral-900);
+  font-size: 1rem;
+}
+
+.hide-button-container {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  input[type='checkbox'] {
+    outline-color: var(--neutral-900);
+  }
+}
+
+/** Flashcard Section Main **/
+
+.flashcard-section-main {
+  padding: 1.5rem 1rem;
+}
+
 /* || Media Queries */
 
 /* Tablet */
@@ -82,6 +140,15 @@ header {
 @media screen and (min-width: 48rem) {
   body {
     padding: 1.25rem 2rem 2.5rem 2rem;
+  }
+
+  .flashcard-section-header {
+    padding: 1.25rem;
+  }
+
+  .section-header-left {
+    flex-direction: row;
+    gap: 1rem;
   }
 }
 
