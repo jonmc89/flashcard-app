@@ -69,7 +69,8 @@ main {
 .mode-item {
   transition:
     border 0.1s ease-in-out,
-    background-color 0.1s ease-in-out;
+    background-color 0.1s ease-in-out,
+    border-color 0.2s ease-in-out;
   cursor: pointer;
   border: 0.0625rem solid transparent;
   border-radius: 62.4375rem;
@@ -84,6 +85,15 @@ main {
 .mode-item-active {
   border: 0.0625rem solid var(--neutral-900);
   background-color: var(--yellow-500);
+}
+
+.mode-item:hover {
+  border-color: var(--neutral-900);
+}
+
+.mode-item:focus {
+  outline-color: var(--blue-600);
+  outline-offset: 0.2rem;
 }
 
 /* Flashcard Section */
@@ -118,6 +128,7 @@ main {
   display: flex;
   align-items: center;
   gap: 0.5rem;
+  transition: background-color 0.1s ease-in-out;
   cursor: pointer;
   border: 0.0625rem solid var(--neutral-900);
   border-radius: 62.4375rem;
@@ -125,6 +136,17 @@ main {
   padding: 0.75rem 1rem;
   color: var(--neutral-900);
   font-size: 1rem;
+}
+
+.catergories-btn:hover,
+.shuffle-btn:hover {
+  background-color: var(--neutral-100);
+}
+
+.catergories-btn:focus,
+.shuffle-btn:focus {
+  outline-color: var(--blue-600);
+  outline-offset: 0.4rem;
 }
 
 .hide-button-container {
@@ -168,7 +190,7 @@ main {
 
 .flashcard-catergory {
   box-shadow: 0.1rem 0.1rem 0.1rem var(--neutral-900);
-  border: 1px solid var(--neutral-900);
+  border: 0.0625rem solid var(--neutral-900);
   border-radius: 62.4375rem;
   background-color: var(--neutral-0);
   padding: 0.05rem 0.75rem;
@@ -211,7 +233,7 @@ main {
 }
 
 .progress-bar {
-  border: 1px solid var(--neutral-900);
+  border: 0.0625rem solid var(--neutral-900);
   border-radius: 62.4375rem;
   background-color: var(--neutral-0);
   width: 3.75rem;
@@ -239,13 +261,17 @@ main {
     font-size: 1rem;
   }
 
-  .i-know-this-btn {
-    background-color: var(--yellow-500);
+  button:focus {
+    outline-color: var(--blue-600);
+    outline-offset: 0.4rem;
   }
+}
+.i-know-this-btn {
+  background-color: var(--yellow-500);
+}
 
-  .reset-progress-btn {
-    background-color: var(--neutral-0);
-  }
+.reset-progress-btn {
+  background-color: var(--neutral-0);
 }
 
 .prev-next-word {
@@ -265,11 +291,21 @@ main {
     display: flex;
     justify-content: center;
     align-items: center;
+    transition: background-color 0.2s ease-in-out;
     cursor: pointer;
     border: 0.0625rem solid var(--neutral-900);
     border-radius: 50%;
     background-color: var(--neutral-0);
     padding: 0.75rem;
+  }
+
+  button:hover {
+    background-color: var(--neutral-100);
+  }
+
+  button:focus {
+    outline-color: var(--blue-600);
+    outline-offset: 0.4rem;
   }
 }
 
@@ -321,7 +357,7 @@ main {
   display: flex;
   justify-content: center;
   align-items: center;
-  border-left: 1px solid var(--neutral-900);
+  border-left: 0.0625rem solid var(--neutral-900);
   width: 6.25rem;
 }
 
