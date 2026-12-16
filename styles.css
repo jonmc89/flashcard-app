@@ -314,8 +314,8 @@ main {
   }
 
   button:focus {
-    outline-color: var(--blue-600);
-    outline-offset: 0.4rem;
+    outline: 0.1px solid var(--neutral-900);
+    box-shadow: 0.2rem 0.2rem 0.1rem var(--blue-600);
   }
 }
 .i-know-this-btn {
