@@ -429,6 +429,12 @@ main {
   background-color: var(--pink-400);
 }
 
+/*** Hide Mode ***/
+
+.hide-study-mode {
+  display: none;
+}
+
 /* || Media Queries */
 
 /* Tablet */
