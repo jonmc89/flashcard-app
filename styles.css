@@ -157,7 +157,11 @@ main {
 
   input[type='checkbox'] {
     cursor: pointer;
-    outline-color: var(--neutral-900);
+    outline: 1px solid var(--neutral-900);
+  }
+
+  input[type='checkbox'] {
+    accent-color: var(--yellow-500);
   }
 }
 
@@ -191,6 +195,14 @@ main {
 
   ul > li:hover {
     background-color: var(--neutral-100);
+  }
+
+  ul > li > input[type='checkbox'] {
+    outline: 0.5px solid var(--neutral-900);
+  }
+
+  ul > li > input[type='checkbox'] {
+    accent-color: var(--yellow-500);
   }
 }
 
