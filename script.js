@@ -19,3 +19,20 @@ modeItemButtonEls.forEach((button) => {
     });
   });
 });
+
+// Catergories Menu
+
+const catergoriesBtnEl = document.getElementById('catergoriesBtn');
+const catergoriesMenuEl = document.getElementById('catergoriesMenu');
+
+catergoriesBtnEl.addEventListener('click', () => {
+  if (catergoriesBtnEl.getAttribute('aria-expanded') === 'false') {
+    catergoriesBtnEl.setAttribute('aria-expanded', 'true');
+    catergoriesMenuEl.inert = false;
+    catergoriesMenuEl.classList.add('show-catergories-menu');
+  } else {
+    catergoriesBtnEl.setAttribute('aria-expanded', 'false');
+    catergoriesMenuEl.inert = true;
+    catergoriesMenuEl.classList.remove('show-catergories-menu');
+  }
+});

@@ -41,7 +41,13 @@
       <section class="flashcard-section">
         <div class="flashcard-section-header">
           <div class="section-header-left">
-            <button class="catergories-btn">
+            <button
+              id="catergoriesBtn"
+              class="catergories-btn"
+              aria-expanded="false"
+              aria-controls="catergoriesMenu"
+              aria-label="Open catergories menu"
+            >
               All Catergories
               <img
                 src="./assets/images/icon-chevron-down.svg"
@@ -57,7 +63,7 @@
             <img src="./assets/images/icon-shuffle.svg" alt="shuffle icon" />
             Shuffle
           </button>
-          <div class="catergories-menu">
+          <div id="catergoriesMenu" class="catergories-menu" inert>
             <ul>
               <li>
                 <input type="checkbox" />
