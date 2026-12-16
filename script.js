@@ -4,6 +4,7 @@ const modeItemButtonEls = document.querySelectorAll('.mode-item');
 
 const flashCardSectionEl = document.getElementById('flashcardSection');
 const statsSectionEl = document.getElementById('statsSection');
+const createCardSectionEl = document.getElementById('createCardSection');
 
 modeItemButtonEls.forEach((button) => {
   button.addEventListener('click', (event) => {
@@ -16,14 +17,14 @@ modeItemButtonEls.forEach((button) => {
       );
       if (button === clickedButton) {
         button.classList.add('mode-item-active');
-
-        flashCardSectionEl.classList.add('hide-study-mode');
-
-        statsSectionEl.classList.add('hide-study-mode');
+        flashCardSectionEl.classList.add('hide-mode');
+        statsSectionEl.classList.add('hide-mode');
+        createCardSectionEl.classList.remove('hide-mode');
       } else {
         button.classList.remove('mode-item-active');
-        flashCardSectionEl.classList.remove('hide-study-mode');
-        statsSectionEl.classList.remove('hide-study-mode');
+        flashCardSectionEl.classList.remove('hide-mode');
+        statsSectionEl.classList.remove('hide-mode');
+        createCardSectionEl.classList.add('hide-mode');
       }
     });
   });

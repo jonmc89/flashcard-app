@@ -38,7 +38,8 @@
       </div>
     </header>
     <main>
-      <section id="flashcardSection" class="flashcard-section">
+      <!--Study Mode-->
+      <section id="flashcardSection" class="flashcard-section hide-mode">
         <div class="flashcard-section-header">
           <div class="section-header-left">
             <button
@@ -182,7 +183,7 @@
           </button>
         </div>
       </section>
-      <section id="statsSection" class="stats-section">
+      <section id="statsSection" class="stats-section hide-mode">
         <p>Study Statistics</p>
         <div class="stat-item-container">
           <div class="stat-item">
@@ -234,6 +235,31 @@
             </div>
           </div>
         </div>
+      </section>
+      <!--All Cards Mode-->
+      <section id="createCardSection" class="create-card-section">
+        <form id="createCardForm">
+          <label for="question">Question</label>
+          <input
+            type="text"
+            name="question"
+            id="question"
+            placeholder="e.g. What is the capital of france..."
+          />
+          <label for="answer">Answer</label>
+          <input type="text" name="answer" id="answer" placeholder="Paris" />
+          <label for="catergory">Catergory</label>
+          <input
+            type="text"
+            name="catergory"
+            id="catergory"
+            placeholder="Geography"
+          />
+          <button type="submit">
+            <img src="./assets/images/icon-circle-plus.svg" alt="plus icon" />
+            Creat Card
+          </button>
+        </form>
       </section>
     </main>
   </body>
