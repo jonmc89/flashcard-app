@@ -465,9 +465,13 @@ main {
       font-size: 1rem;
     }
 
-    button:focus {
-      outline: 0.1px solid var(--neutral-900);
+    button:hover {
       box-shadow: 0.2rem 0.2rem 0.1rem var(--blue-600);
+    }
+
+    button:focus {
+      outline: 2px solid var(--blue-600);
+      outline-offset: -0.5rem;
     }
   }
 }
