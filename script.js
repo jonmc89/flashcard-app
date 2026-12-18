@@ -1,3 +1,5 @@
+// Fetch Data
+
 // Mode Selector
 
 const modeItemButtonEls = document.querySelectorAll('.mode-item');
