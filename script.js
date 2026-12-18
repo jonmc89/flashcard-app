@@ -1,5 +1,22 @@
 // Fetch Data
 
+async function getData() {
+  try {
+    const response = await fetch('data.json');
+
+    if (!response.ok) {
+      throw new Error('Something went wrong');
+    }
+
+    const data = await response.json();
+    console.log(data);
+  } catch (error) {
+    console.log('Failed to obtain data', error);
+  }
+}
+
+getData();
+
 // Mode Selector
 
 const modeItemButtonEls = document.querySelectorAll('.mode-item');
