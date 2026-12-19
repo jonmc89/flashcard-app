@@ -39,7 +39,7 @@
     </header>
     <main>
       <!--Study Mode-->
-      <section id="flashcardSection" class="flashcard-section hide-mode">
+      <section id="flashcardSection" class="flashcard-section">
         <div class="flashcard-section-header">
           <div class="section-header-left">
             <button
@@ -128,17 +128,21 @@
           </div>
         </div>
         <div class="flashcard-section-main">
-          <div class="flashcard">
+          <div id="flashcard" class="flashcard">
             <div class="flashcard-catergory">
-              <p>Web Development</p>
+              <p id="flashCardCatergory"></p>
             </div>
             <div class="question-answer-container">
-              <p class="question">What does HTML stand for?</p>
-              <p class="answer">Click to reveal answer</p>
+              <p id="flashCardQuestion" class="question"></p>
+              <p id="flashCardClickText" class="answer">
+                Click to reveal answer
+              </p>
+              <p id="answerHeader" class="answer-header">Answer</p>
+              <p id="answerValue" class="answer-text"></p>
             </div>
             <div class="progress-scroll">
               <div class="progress-bar"></div>
-              <p>0/5</p>
+              <p><span id="masteredValue"></span> /5</p>
             </div>
             <img
               class="star blue-star"
@@ -152,29 +156,32 @@
             />
           </div>
           <div class="flashcard-section-btns-container">
-            <button class="i-know-this-btn">
+            <button id="iKnowThisBtn" class="i-know-this-btn">
               <img
                 src="./assets/images/icon-circle-check.svg"
                 alt="circle check icon"
               />
               I Know This
             </button>
-            <button class="reset-progress-btn">
+            <button id="resetBtn" class="reset-progress-btn">
               <img src="./assets/images/icon-reset.svg" alt="reset icon" />
               Reset Progress
             </button>
           </div>
         </div>
         <div class="flashcard-section-footer">
-          <button class="previous-btn">
+          <button id="prevCard" class="previous-btn">
             <img
               src="./assets/images/icon-chevron-left.svg"
               alt="chevron left icon"
             />
             <p class="prev-next-word">Previous</p>
           </button>
-          <p>Cards 1 of 40</p>
-          <button class="next-btn">
+          <p>
+            Cards <span id="currentCardIndex">1</span> of
+            <span id="flashcardFooterCardAmount"></span>
+          </p>
+          <button id="nextCard" class="next-btn">
             <p class="prev-next-word">Next</p>
             <img
               src="./assets/images/icon-chevron-right.svg"
@@ -183,13 +190,13 @@
           </button>
         </div>
       </section>
-      <section id="statsSection" class="stats-section hide-mode">
+      <section id="statsSection" class="stats-section">
         <p>Study Statistics</p>
         <div class="stat-item-container">
           <div class="stat-item">
             <div class="stat-text">
               <p>Total Cards</p>
-              <p><strong>40</strong></p>
+              <p><strong id="totalCardsNum"></strong></p>
             </div>
             <div class="stat-catergory stat-total">
               <img
@@ -237,7 +244,7 @@
         </div>
       </section>
       <!--All Cards Mode-->
-      <section id="createCardSection" class="create-card-section">
+      <section id="createCardSection" class="create-card-section hide-mode">
         <form id="createCardForm">
           <label for="question">Question</label>
           <input
@@ -261,7 +268,7 @@
           </button>
         </form>
       </section>
-      <section class="create-card-btns-wrapper">
+      <section class="create-card-btns-wrapper hide-mode">
         <div class="create-card-btns-left">
           <button>All Catergories</button>
           <div class="create-card-hide-wrapper">
